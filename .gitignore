@@ -1,15 +1,38 @@
-# Ignore executable
-krs_app.exe
+# ========================
+# Build outputs
+# ========================
+build/
+*.exe
+*.out
+krs_app
+sistemKRS.exe
 
-# VSCode settings (optional)
-.vscode/
-
-# Ignore data files
-*.dat
-*.txt
-
-# Temp file
-*~ 
-*.obj
+# Object files
 *.o
+*.obj
+
+# ========================
+# Runtime data files
+# (dibuat otomatis saat program dijalankan)
+# ========================
+*.dat
 *.log
+
+# ========================
+# KRS export files
+# ========================
+*_KRS.txt
+
+# ========================
+# IDE & Editor
+# ========================
+.vscode/
+.idea/
+*.swp
+*~
+
+# ========================
+# OS Files
+# ========================
+.DS_Store
+Thumbs.db
